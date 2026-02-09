@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pricing Card</title>
+
+<style>
+:root {
+  --primary-color: #1e90ff;
+  --bg-color: #ffffff;
+  --text-color: #222;
+  --border-color: #eee;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.pricing {
+  width: 300px;
+  margin: 60px auto;
+  background-color: var(--bg-color);
+  box-shadow: 0 0 10px #ccc;
+  padding: 20px;
+  text-align: left;
+  border-radius: 8px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 18px;
+  color: green;
+  margin-bottom: 15px;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.features li {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.btn {
+  background: var(--primary-color);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  width: 100%;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #125ab8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="pricing">
+  <h2 class="title">Basic Plan</h2>
+  <p class="price">$9.99 / month</p>
+
+  <ul class="features">
+    <li>1 GB Storage</li>
+    <li>Basic Support</li>
+    <li>All Core Features</li>
+  </ul>
+
+  <button class="btn">Start Trial</button>
+</div>
+
+</body>
+</html>
